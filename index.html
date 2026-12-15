@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>SILIN ADVERTISING — هوية تُرى، وأثر يبقى</title>
+<meta name="description" content="سيلين للدعاية والإعلان — وكالة إبداعية للحلول الإعلانية والرقمية المتكاملة: التصميم والإعلام، التنفيذ والتوريد الإعلاني، والحلول الرقمية والبرمجية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Archivo:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#B50931; --red-dark:#8f0726; --red-bright:#e8234f;
+  --black:#141414; --grey:#D1D1D1; --paper:#FAFAFA;
+  --bg:#FAFAFA; --surface:#ffffff; --ink:#141414; --muted:#555555; --line:#e3e3e3; --soft:#f0f0f0;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#101010; --surface:#1a1a1a; --ink:#FAFAFA; --muted:#bdbdbd; --line:#2d2d2d; --soft:#1e1e1e; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Cairo",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 84px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.latin{font-family:"Archivo","Cairo",sans-serif;direction:ltr;unicode-bidi:isolate}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(20,20,20,.97);color:#FAFAFA;border-bottom:1px solid #2b2b2b}
+.nav{display:flex;align-items:center;gap:26px;min-height:68px;position:relative}
+.logo{text-decoration:none;display:inline-flex;align-items:center;flex:none;background:#fff;padding:6px 14px;border-radius:10px}
+.logo img{height:44px;width:auto;display:block}
+footer .logo img{height:52px}
+.nav nav{display:flex;gap:22px;margin-inline-start:auto}
+.nav nav a{text-decoration:none;font-weight:700;font-size:15px;color:#e9e9e9;padding:10px 2px;white-space:nowrap}
+.nav nav a:hover{color:#fff;box-shadow:inset 0 -3px 0 var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 26px;border-radius:999px;
+  border:2px solid transparent;text-decoration:none;font-weight:800;font-size:16px;transition:background .15s,border-color .15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:#FAFAFA;border-color:#555}
+.btn-ghost:hover{border-color:#FAFAFA}
+.btn-white{background:#fff;color:var(--red)}
+.btn-outline{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-outline:hover{border-color:var(--red);color:var(--red)}
+.nav .btn{min-height:44px;padding:8px 20px;font-size:15px;flex:none}
+.menu-btn{display:none;margin-inline-start:auto;background:none;border:1px solid #555;color:#fff;border-radius:10px;width:46px;height:46px;font-size:22px}
+
+/* ===== Hero ===== */
+.hero{background:var(--black);color:#FAFAFA;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:70px 0 78px;position:relative;z-index:1}
+.hero .tag{display:inline-flex;align-items:center;gap:9px;border:1px solid #444;border-radius:999px;padding:6px 16px;font-weight:700;font-size:14px;color:var(--grey)}
+.hero .tag i{width:9px;height:9px;border-radius:50%;background:var(--red-bright);display:inline-block;flex:none}
+.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:1.22;font-weight:900;margin:24px 0 8px}
+.hero h1 .red{color:var(--red-bright)}
+.hero .slogan{font-size:clamp(20px,2.6vw,27px);font-weight:800;margin:0 0 14px}
+.hero p.lead{color:#cfcfcf;font-size:18px;max-width:35em;margin:0 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-sectors{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px;padding:0;list-style:none}
+.hero-sectors a{display:inline-flex;gap:8px;align-items:baseline;text-decoration:none;border:1px solid #3a3a3a;border-radius:999px;padding:7px 16px;font-size:14.5px;font-weight:800;color:#e6e6e6}
+.hero-sectors a:hover{border-color:var(--red-bright);color:#fff}
+.hero-sectors .latin{font-size:12.5px;letter-spacing:1.5px;color:var(--red-bright);font-weight:900}
+.hero-board{background:var(--paper);color:var(--black);position:relative;overflow:hidden;border-top:6px solid var(--red)}
+.hb-banner{width:100%;height:auto;display:block}
+.hb-inner{padding:30px 34px 30px;position:relative;text-align:center}
+.hb-slogan{font-size:clamp(32px,3.6vw,44px);font-weight:900;line-height:1.4;margin:0 0 10px;position:relative;z-index:1}
+.hb-slogan .red{color:var(--red)}
+.hb-sub{color:#555;font-weight:700;font-size:17px;line-height:1.9;margin:0 auto;max-width:30em;position:relative;z-index:1}
+.hb-foot{display:flex;justify-content:center;align-items:center;gap:10px 28px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1px solid #e2e2e2;font-weight:900;font-size:17px;position:relative;z-index:1}
+.hb-foot .hash{color:var(--red)}
+
+/* ===== Intro film (services video) ===== */
+.intro-film{background:var(--black);color:#FAFAFA;padding:72px 0 78px}
+.intro-film .sec-label{border-color:#2e2e2e}
+.intro-film .sec-label .brand{color:#a8a8a8}
+.film-grid{display:grid;grid-template-columns:1fr 372px;grid-template-areas:"copy film" "services film";gap:26px 64px;align-items:center}
+.film-copy{grid-area:copy;align-self:end}
+.film-copy h2{font-size:clamp(32px,4.6vw,50px);font-weight:900;line-height:1.3;margin:0 0 8px}
+.film-copy h2 .red{color:var(--red-bright)}
+.film-copy .sub{color:var(--red-bright);font-size:clamp(19px,2.4vw,24px);font-weight:800;margin:0 0 14px}
+.film-copy p{color:#cfcfcf;font-size:17.5px;margin:0;max-width:36em}
+.film-services{grid-area:services;align-self:start}
+.film-services ul{list-style:none;margin:0 0 28px;padding:0}
+.film-services li{border-top:1px solid #2e2e2e}
+.film-services li:last-child{border-bottom:1px solid #2e2e2e}
+.film-services a{display:flex;align-items:baseline;gap:18px;text-decoration:none;padding:15px 4px;font-weight:800;font-size:18px;color:#f2f2f2;min-height:52px}
+.film-services a:hover{color:#fff}
+.film-services .no{font-family:"Archivo",sans-serif;color:var(--red-bright);font-weight:900;font-size:15px;direction:ltr;flex:none}
+.film-services .latin{margin-inline-start:auto;font-size:12.5px;letter-spacing:1.5px;color:#a8a8a8;font-weight:900}
+.film-frame{grid-area:film;position:relative;width:min(372px,100%);margin-inline:auto;aspect-ratio:9/16;background:#000;
+  border:1px solid #333;border-top:6px solid var(--red);box-shadow:0 24px 60px rgba(0,0,0,.55);overflow:hidden}
+.film-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.film-play{position:absolute;inset:0;width:100%;border:0;padding:0;cursor:pointer;color:#fff;font:inherit;
+  background:linear-gradient(to top,rgba(10,10,10,.72),transparent 42%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  transition:opacity .2s}
+.film-play .disc{width:88px;height:88px;border-radius:50%;background:var(--red);display:grid;place-items:center;
+  box-shadow:0 12px 34px rgba(0,0,0,.5);transition:background .15s,transform .15s}
+.film-play:hover .disc,.film-play:focus-visible .disc{background:var(--red-dark);transform:scale(1.05)}
+.film-play .disc svg{width:34px;height:34px;fill:#fff;margin-inline-start:5px}
+.film-play .play-label{font-weight:900;font-size:19px;background:rgba(20,20,20,.78);padding:7px 22px;border-radius:999px}
+.film-play .dur{position:absolute;top:16px;inset-inline-start:16px;background:rgba(20,20,20,.85);color:#fff;
+  padding:4px 13px;border-radius:999px;font-size:13.5px;font-weight:800;direction:ltr}
+.film-frame.playing .film-play{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.film-play,.film-play .disc{transition:none}}
+
+/* ===== Marquee ===== */
+.strip{background:var(--red);color:#fff;overflow:hidden;padding:13px 0}
+.strip-track{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-weight:900;font-size:17px;white-space:nowrap}
+.strip-track span::after{content:"◆";margin-inline-start:44px;font-size:11px;vertical-align:middle;opacity:.75}
+@keyframes slide{to{transform:translateX(50%)}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}html{scroll-behavior:auto}}
+
+/* ===== Editorial sections (company-profile style) ===== */
+section{padding:82px 0}
+.sec-label{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:38px}
+.sec-label .brand{font-family:"Archivo",sans-serif;font-size:13px;font-weight:800;letter-spacing:2.5px;direction:ltr;color:var(--muted)}
+.sec-label .num{font-family:"Archivo",sans-serif;font-size:13px;font-weight:900;letter-spacing:2px;direction:ltr;color:var(--red)}
+.sec-head{max-width:48em;margin-bottom:44px}
+.sec-head h2{font-size:clamp(32px,4.6vw,50px);font-weight:900;line-height:1.3;margin:0 0 8px}
+.sec-head .sub{color:var(--red);font-size:clamp(19px,2.4vw,24px);font-weight:800;margin:0 0 16px}
+.sec-head p{color:var(--muted);font-size:17px;margin:0}
+.sec-head .rule{width:64px;height:4px;background:var(--red);margin-top:22px}
+.dark .sec-label{border-color:#2e2e2e}
+.dark .sec-label .brand{color:#a8a8a8}
+.dark .sec-head p{color:#c9c9c9}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:start}
+.about-text p{font-size:17.5px;color:var(--muted);margin:0 0 18px}
+.about-text p strong{color:var(--ink)}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;margin-top:14px}
+.vm article{border-top:3px solid var(--red);padding-top:18px}
+.vm h3{margin:0 0 8px;font-size:21px;font-weight:900}
+.vm p{margin:0;color:var(--muted);font-size:15.5px}
+.philosophy{background:var(--soft);border-inline-start:5px solid var(--red);padding:26px 28px;margin-top:36px}
+.philosophy h3{margin:0 0 6px;font-size:20px;font-weight:900}
+.philosophy p{margin:0;font-size:17px;font-weight:700}
+.identity-card{background:var(--black);color:#FAFAFA;padding:32px;position:sticky;top:92px}
+.identity-card>img{width:100%;height:auto;display:block;margin-bottom:22px}
+.identity-card h3{margin:0 0 4px;font-size:22px;font-weight:900}
+.identity-card>p{color:#c9c9c9;margin:0 0 22px;font-size:15px}
+.swatch{display:flex;align-items:center;gap:15px;padding:12px 0;border-bottom:1px dashed #333}
+.swatch:last-of-type{border-bottom:none}
+.swatch i{width:54px;height:40px;flex:none;border:1px solid #3a3a3a}
+.swatch b{font-size:16.5px;display:block;line-height:1.5}
+.swatch small{color:#a8a8a8;font-weight:600;font-size:13px}
+.swatch code{margin-inline-start:auto;font-family:ui-monospace,monospace;font-weight:700;direction:ltr;color:#c9c9c9}
+.identity-card .apps-line{margin:22px 0 0;padding-top:18px;border-top:1px solid #333;font-weight:800;font-size:15px;color:#e6e6e6}
+.identity-card .apps-line .hash{color:var(--red-bright)}
+
+/* Sectors overview (black) */
+.sectors{background:var(--black);color:#FAFAFA}
+.sector-row{display:grid;grid-template-columns:110px 1fr 230px auto;gap:26px;align-items:center;padding:34px 6px;border-top:1px solid #2e2e2e;text-decoration:none}
+.sector-row .thumb{width:230px;height:132px;object-fit:cover;border-top:4px solid var(--red)}
+.sector-row:last-child{border-bottom:1px solid #2e2e2e}
+.sector-row .no{font-family:"Archivo",sans-serif;font-size:52px;font-weight:900;color:#3d3d3d;line-height:1;direction:ltr;text-align:left;transition:color .15s}
+.sector-row:hover .no{color:var(--red-bright)}
+.sector-row h3{margin:0;font-size:clamp(24px,3.4vw,36px);font-weight:900;line-height:1.35}
+.sector-row h3 .latin{letter-spacing:2px}
+.sector-row h3 small{display:block;font-size:clamp(18px,2.2vw,23px);color:#e6e6e6}
+.sector-row p{margin:8px 0 0;color:#bdbdbd;font-size:16px;max-width:42em}
+.sector-row .go{width:52px;height:52px;border:1.5px solid #444;border-radius:50%;display:grid;place-items:center;font-size:22px;flex:none;transition:background .15s,border-color .15s}
+.sector-row:hover .go{background:var(--red);border-color:var(--red)}
+
+/* Sector detail */
+.sector-detail.alt{background:var(--soft)}
+.sector-title{font-family:"Archivo",sans-serif;direction:ltr;text-align:right;font-size:clamp(34px,5.4vw,60px);font-weight:900;letter-spacing:1px;line-height:1.15;margin:0}
+.sector-title .red{color:var(--red)}
+.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.service-card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--red);overflow:hidden;display:flex;flex-direction:column}
+.service-card.wide{grid-column:1/-1}
+.sc-media{position:relative;background:var(--soft)}
+.sc-media>img{width:100%;height:330px;object-fit:cover;display:block}
+.sc-media.portrait{background:#0e2242}
+.sc-media.portrait>img{width:min(100%,420px);height:auto;margin-inline:auto}
+.service-card.wide .sc-media>img{height:440px}
+.service-card.wide .sc-media.portrait>img{height:auto;object-fit:contain}
+.sc-tag{position:absolute;bottom:14px;inset-inline-start:14px;background:rgba(20,20,20,.85);color:#fff;padding:6px 15px;border-radius:999px;font-size:13.5px;font-weight:800}
+.sc-gallery{display:grid;gap:3px;background:var(--soft)}
+.sc-gallery.cols3{grid-template-columns:repeat(3,1fr)}
+.sc-gallery.cols4{grid-template-columns:repeat(4,1fr)}
+.sc-gallery figure{margin:0;position:relative;overflow:hidden}
+.sc-gallery img{width:100%;height:320px;object-fit:cover;display:block}
+.sc-gallery.cols4 img{height:380px;object-position:top center}
+.sc-gallery figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 16px 12px;color:#fff;font-weight:800;font-size:14.5px;
+  background:linear-gradient(to top,rgba(10,10,10,.88),transparent)}
+.sc-gallery figcaption .latin{display:block;color:#ffb3c2;font-size:12.5px;letter-spacing:1.5px;font-weight:900}
+.sc-duo{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#141414;position:relative}
+.sc-duo figure{margin:0;background:#141414;display:flex;align-items:center;justify-content:center}
+.sc-duo img{width:100%;height:560px;object-fit:contain;display:block}
+.sc-body{padding:24px 26px 27px;display:flex;gap:18px;align-items:flex-start}
+.sc-body .no{font-family:"Archivo",sans-serif;font-size:24px;font-weight:900;color:var(--red);direction:ltr;line-height:1.3;flex:none}
+.sc-body h3{margin:0 0 6px;font-size:22px;font-weight:900;line-height:1.45}
+.sc-body p{margin:0;color:var(--muted);font-size:16px}
+.note-box{background:var(--surface);border-inline-start:5px solid var(--red);padding:24px 28px;margin-top:34px}
+.sector-detail:not(.alt) .note-box{background:var(--soft)}
+.note-box h3{margin:0 0 6px;font-size:19px;font-weight:900}
+.note-box p{margin:0;color:var(--muted);font-size:16px}
+.note-box p strong{color:var(--ink)}
+
+/* Approach */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.step{border-top:4px solid var(--line);padding:24px 18px 6px 0;position:relative}
+.step .no{font-family:"Archivo",sans-serif;font-size:20px;font-weight:900;color:var(--red);direction:ltr;display:block;text-align:right;margin-bottom:10px}
+.step::before{content:"";position:absolute;top:-4px;inset-inline-start:0;width:44px;height:4px;background:var(--red)}
+.step h3{margin:0 0 8px;font-size:19.5px;font-weight:900;line-height:1.5}
+.step p{margin:0;color:var(--muted);font-size:15px}
+
+/* Fields */
+.fields{background:var(--black);color:#FAFAFA}
+.fields-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.field-item{display:flex;align-items:baseline;gap:18px;padding:19px 2px;border-bottom:1px solid #2b2b2b;font-size:19px;font-weight:800}
+.field-item .no{font-family:"Archivo",sans-serif;color:var(--red-bright);font-weight:900;font-size:16px;direction:ltr;flex:none}
+.fields .note-box{background:#1d1d1d;margin-top:40px}
+.fields .note-box p{color:#c9c9c9}
+.fields .note-box p strong{color:#fff}
+
+/* Order */
+.order-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+form{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--red);padding:32px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:800;margin-bottom:7px;font-size:15px}
+.field input,.field select,.field textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:12px;
+  padding:12px 15px;min-height:50px;font-size:16px}
+.field textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:9px 17px;min-height:44px;font-weight:800;font-size:14.5px}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.chip-count{color:var(--muted);font-size:14px;font-weight:700;margin-top:10px}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.copy-note{color:#1c7a3d;font-weight:800;font-size:14.5px;min-height:24px;margin:10px 0 0}
+@media (prefers-color-scheme:dark){.copy-note{color:#7dd79a}}
+.preview{background:var(--black);color:#FAFAFA;padding:28px;position:sticky;top:92px}
+.preview h3{margin:0 0 4px;font-size:20px;font-weight:900}
+.preview .hint{color:#bdbdbd;font-size:14.5px;margin:0 0 16px}
+.preview pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;background:#1d1d1d;border:1px dashed #444;
+  padding:18px;margin:0 0 18px;font-size:15.5px;line-height:1.9;color:#f2f2f2;min-height:190px}
+
+/* FAQ */
+.faq{max-width:840px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:900;font-size:18px;padding:20px 4px;min-height:48px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:26px;font-weight:900;flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:0;padding:0 4px 22px;font-size:16px;max-width:46em}
+
+/* CTA + footer */
+.cta{background:var(--red);color:#fff;text-align:center;padding:72px 0}
+.cta h2{font-size:clamp(30px,5vw,50px);font-weight:900;margin:0 0 12px;line-height:1.35}
+.cta p{margin:0 auto 28px;max-width:40em;color:#ffe1e8;font-size:17px}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--black);color:#cfcfcf;padding:46px 0 30px}
+.foot{display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.foot .logo{color:#FAFAFA}
+.foot nav{display:flex;gap:8px 22px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:700;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
+.foot nav a:hover{color:#fff}
+.foot .hash{font-weight:900;color:#FAFAFA}
+.foot small{display:block;width:100%;border-top:1px solid #2c2c2c;padding-top:18px;margin-top:8px;color:#9a9a9a}
+
+/* Floating messenger */
+.messenger-fab{position:fixed;inset-inline-start:18px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);
+  z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:900;
+  padding:13px 22px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.35);min-height:52px}
+.messenger-fab:hover{background:var(--red-dark)}
+.messenger-fab svg{width:24px;height:24px;fill:#fff;flex:none}
+
+@media (max-width:1020px){
+  .nav nav{display:none}
+  .menu-btn{display:block}
+  .nav nav.open{display:flex;position:absolute;top:68px;inset-inline:-20px;background:#141414;flex-direction:column;gap:0;padding:10px 20px 18px;border-bottom:1px solid #2b2b2b}
+  .nav nav.open a{padding:14px 4px;border-bottom:1px solid #262626}
+  .steps{grid-template-columns:repeat(2,1fr);gap:26px 20px}
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;padding:50px 0 60px}
+  .intro-film{padding:56px 0 62px}
+  .film-grid{grid-template-columns:1fr;grid-template-areas:"copy" "film" "services";gap:30px}
+  .film-frame{width:min(340px,92vw)}
+  .about-grid,.order-grid{grid-template-columns:1fr}
+  .identity-card,.preview{position:static}
+  .fields-grid{grid-template-columns:1fr}
+  .sector-row{grid-template-columns:80px 1fr auto}
+  .sector-row .thumb{display:none}
+}
+@media (max-width:640px){
+  section{padding:58px 0}
+  .nav .btn{display:none}
+  .vm,.two{grid-template-columns:1fr}
+  .vm{gap:26px}
+  .sector-row{grid-template-columns:64px 1fr;gap:18px;padding:28px 2px}
+  .sector-row .no{font-size:38px}
+  .sector-row .go{display:none}
+  .service-grid{grid-template-columns:1fr}
+  .sc-media>img,.service-card.wide .sc-media>img{height:250px}
+  .sc-gallery.cols3{grid-template-columns:1fr}
+  .sc-gallery.cols3 img{height:240px}
+  .sc-gallery.cols4{grid-template-columns:1fr 1fr}
+  .sc-gallery.cols4 img{height:290px}
+  .sc-duo{grid-template-columns:1fr}
+  .sc-duo img{height:auto}
+  .sc-body{padding:20px 18px 22px;gap:14px}
+  .hb-inner{padding:22px 20px 24px}
+  .logo img{height:36px}
+  .steps{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1;white-space:nowrap;padding:10px 12px;font-size:15px}
+  form,.preview{padding:24px 18px}
+  .messenger-fab{padding:12px 18px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="SILIN ADVERTISING — الرئيسية"><img data-asset="a01" alt="شعار SILIN ADVERTISING الأصلي" width="1085" height="325"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="أقسام الموقع">
+      <a href="#about">من نحن</a>
+      <a href="#sectors">قطاعاتنا</a>
+      <a href="#approach">منهجيتنا</a>
+      <a href="#fields">مجالات نخدمها</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <a class="btn btn-red" href="https://m.me/Asmaasilini" target="_blank" rel="noopener">تواصل عبر مسنجر</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag"><i></i> SILIN ADVERTISING — وكالة إبداعية مستقلة</span>
+        <h1>هوية <span class="red">تُرى</span>…<br>وأثرٌ يبقى</h1>
+        <p class="slogan">SILIN هي عنوانك للتميّز</p>
+        <p class="lead">وكالة إبداعية للحلول الإعلانية والرقمية المتكاملة. نمنح الشركات والمشاريع حضوراً بصرياً ومؤسسياً يعكس هويتها وقيمها — من بناء الهوية إلى حضورها في الواقع والعالم الرقمي، تحت مظلة واحدة.</p>
+        <div class="hero-cta">
+          <a class="btn btn-red" href="#order">اطلب خدمتك الآن</a>
+          <a class="btn btn-ghost" href="#sectors">استكشف قطاعاتنا</a>
+        </div>
+        <ul class="hero-sectors">
+          <li><a href="#creative"><span class="latin">CREATIVE</span> التصميم والإعلام</a></li>
+          <li><a href="#production"><span class="latin">PRODUCTION</span> التنفيذ والتوريد</a></li>
+          <li><a href="#digital"><span class="latin">DIGITAL</span> الحلول الرقمية</a></li>
+        </ul>
+      </div>
+      <div class="hero-board" aria-label="شعار SILIN الأصلي">
+        <img class="hb-banner" data-asset="a02" width="1640" height="624" alt="شعار SILIN ADVERTISING الأصلي — هويتك تبدأ بفكرة، وتتميز بالإبداع. تصميم جرافيك، هويات بصرية، محتوى رقمي">
+        <div class="hb-inner">
+        <p class="hb-slogan">هوية <span class="red">تُرى</span>… وأثرٌ يبقى</p>
+        <p class="hb-sub">ثلاثة قطاعات. رؤية واحدة. حلول متكاملة من بناء الهوية إلى حضورها في الواقع والعالم الرقمي.</p>
+        <div class="hb-foot"><span>SILIN هي عنوانك للتميّز</span><span class="hash">#هوية_تُرى_وأثر_يبقى</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track" id="stripTrack">
+      <span>هويات بصرية</span><span>إدارة محتوى</span><span>حملات إعلانية</span><span>لافتات مجسمة</span><span>أزياء مؤسسية</span><span>تغليف ومطبوعات</span><span>شاشات LED</span><span>مواقع إلكترونية</span><span>تطبيقات وأنظمة</span>
+    </div>
+  </div>
+
+  <!-- Intro film: تعريف بخدمات الشركة -->
+  <section id="intro-film" class="intro-film dark" aria-label="الفيديو التعريفي بخدمات SILIN">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">INTRO FILM</span></div>
+      <div class="film-grid">
+        <div class="film-copy">
+          <h2>تعرّف على خدمات <span class="red">SILIN</span></h2>
+          <p class="sub">قبل أن يتحدث مشروعك… تتحدث هويته.</p>
+          <p>شاهد فيلمنا التعريفي القصير، وتعرّف في 35 ثانية على ما نصنعه لعلامتك: هوية بصرية متكاملة، مواقع إلكترونية تليق بطموحك، وحضور إعلاني ورقمي متكامل.</p>
+        </div>
+        <div class="film-frame" id="filmFrame">
+          <video id="introVideo" data-asset="a03" data-asset-poster="a04"
+                 width="720" height="1280" preload="metadata" playsinline
+                 aria-label="الفيديو الإعلاني التعريفي بخدمات SILIN ADVERTISING — 35 ثانية"></video>
+          <button type="button" class="film-play" id="filmPlay" aria-label="تشغيل الفيديو التعريفي بخدمات SILIN مع الصوت">
+            <span class="dur">0:35</span>
+            <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="play-label" id="filmPlayLabel">شغّل الفيديو بالصوت</span>
+          </button>
+        </div>
+        <div class="film-services">
+          <ul>
+            <li><a href="#creative"><span class="no">01</span> صناعة الهوية البصرية <span class="latin">VISUAL IDENTITY</span></a></li>
+            <li><a href="#digital"><span class="no">02</span> تصميم وتطوير المواقع الإلكترونية <span class="latin">WEB DESIGN</span></a></li>
+            <li><a href="#sectors"><span class="no">03</span> التصميم الإعلاني والتطبيقات والحلول الرقمية <span class="latin">DIGITAL</span></a></li>
+          </ul>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-red" id="filmPlayBtn">شاهد الفيديو الآن</button>
+            <a class="btn btn-ghost" href="#order">اطلب خدمتك</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">01 / ABOUT SILIN</span></div>
+      <div class="sec-head">
+        <h2>من نحن</h2>
+        <p class="sub">وكالة إبداعية للحلول الإعلانية والرقمية المتكاملة.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="about-grid">
+        <div>
+          <div class="about-text">
+            <p><strong>سيلين للدعاية والإعلان (SILIN ADVERTISING)</strong> وكالة إبداعية مستقلة انطلقت بمبادرة فردية، بهدف منح الشركات والمشاريع حضوراً بصرياً ومؤسسياً يعكس هويتها وقيمها.</p>
+            <p>نستند إلى خبرة مؤسِّسة سيلين في إدارة حسابات التواصل الاجتماعي وتصميم المحتوى الإعلاني وبناء الهويات البصرية في مجالات تجارية وخدمية متنوعة، ونوسّع هذا التخصص ليجمع <strong>التصميم الإبداعي، وتنفيذ التجهيزات الإعلانية، وتطوير الحلول الرقمية</strong> تحت مظلة واحدة.</p>
+          </div>
+          <div class="vm">
+            <article>
+              <h3>رؤيتنا</h3>
+              <p>أن نكون شريكاً إبداعياً للعلامات التجارية، ونحوّل أفكارها إلى هويات وتجارب متكاملة تواكب طموحها وتطورها.</p>
+            </article>
+            <article>
+              <h3>رسالتنا</h3>
+              <p>ربط الفن بالتنفيذ والتقنية، وتقديم حلول مدروسة تتناسب مع احتياجات كل مشروع وطبيعة جمهوره.</p>
+            </article>
+          </div>
+          <div class="philosophy">
+            <h3>فلسفتنا</h3>
+            <p>التصميم ليس مجرد مظهر جميل؛ بل لغة متكاملة تُعرّف الجمهور بالعلامة التجارية وتمنحها شخصية واضحة ومتسقة.</p>
+          </div>
+        </div>
+        <aside class="identity-card" aria-label="هوية SILIN البصرية">
+          <img data-asset="a02" width="1640" height="624" loading="eager" alt="شعار SILIN ADVERTISING الأصلي — هويتك تبدأ بفكرة، وتتميز بالإبداع">
+          <h3>هوية SILIN</h3>
+          <p>قبل أن نبني هوية أي علامة، بنينا هويتنا نحن — بنفس الانضباط الذي نطبّقه على مشروعك.</p>
+          <div class="swatch"><i style="background:#B50931"></i><span><b>أحمر SILIN</b><small>لون الحضور والتميّز</small></span><code>#B50931</code></div>
+          <div class="swatch"><i style="background:#141414"></i><span><b>الأسود</b><small>الثقة والفخامة</small></span><code>#141414</code></div>
+          <div class="swatch"><i style="background:#D1D1D1"></i><span><b>الرمادي</b><small>التوازن والهدوء</small></span><code>#D1D1D1</code></div>
+          <div class="swatch"><i style="background:#FAFAFA"></i><span><b>الأبيض</b><small>الوضوح والمساحة النظيفة</small></span><code>#FAFAFA</code></div>
+          <p class="apps-line">شعار واحد، ألوان ثابتة، وحضور لا يُنسى. <span class="hash">#هوية_تُرى_وأثر_يبقى</span></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Sectors overview -->
+  <section id="sectors" class="sectors dark">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">02 / BUSINESS STRUCTURE</span></div>
+      <div class="sec-head">
+        <h2>ثلاثة قطاعات.<br>رؤية واحدة.</h2>
+        <p>حلول متكاملة من بناء الهوية إلى حضورها في الواقع والعالم الرقمي. اختر قطاعاً واحداً، أو اجمع القطاعات الثلاثة في مشروع واحد.</p>
+      </div>
+      <a class="sector-row" href="#creative">
+        <span class="no">01</span>
+        <span>
+          <h3><span class="latin">CREATIVE</span><small>التصميم والإعلام</small></h3>
+          <p>بناء الشخصية البصرية للعلامة وتصميم المحتوى وإدارة حضورها الإعلاني.</p>
+        </span>
+        <img class="thumb" data-asset="a05" alt="" loading="eager" width="960" height="640">
+        <span class="go" aria-hidden="true">←</span>
+      </a>
+      <a class="sector-row" href="#production">
+        <span class="no">02</span>
+        <span>
+          <h3><span class="latin">PRODUCTION</span><small>التنفيذ والتوريد</small></h3>
+          <p>تحويل الهوية إلى منتجات وتجهيزات ملموسة، من اللافتات والتغليف إلى الأزياء المؤسسية.</p>
+        </span>
+        <img class="thumb" data-asset="a06" alt="" loading="eager" width="960" height="640">
+        <span class="go" aria-hidden="true">←</span>
+      </a>
+      <a class="sector-row" href="#digital">
+        <span class="no">03</span>
+        <span>
+          <h3><span class="latin">DIGITAL</span><small>الحلول الرقمية</small></h3>
+          <p>تطوير المواقع والتطبيقات والأنظمة المخصصة، وتوفير حلول اشتراك وفق احتياجات الشركات.</p>
+        </span>
+        <img class="thumb" data-asset="a07" alt="" loading="eager" width="960" height="640">
+        <span class="go" aria-hidden="true">←</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 03 Creative -->
+  <section id="creative" class="sector-detail">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">03 / CREATIVE</span></div>
+      <div class="sec-head">
+        <h2 class="sector-title">SILIN <span class="red">CREATIVE</span></h2>
+        <p class="sub">التصميم والإعلام</p>
+        <p>نبني لغة بصرية متماسكة، ونترجم أهداف العلامة التجارية إلى محتوى إعلاني يعبّر عنها في مختلف قنوات الاتصال.</p>
+      </div>
+      <div class="service-grid">
+      <article class="service-card wide">
+        <div class="sc-gallery cols3">
+          <figure><img data-asset="a05" width="960" height="640" loading="eager" alt="شعار عطور فاخر بحرف V ذهبي بارز مطبوع على ورق فايبر عاجي لعلامة افتراضية اسمها VELORA"><figcaption><span class="latin">VELORA</span>عطور فاخرة — ذهبي بارز على فايبر عاجي</figcaption></figure>
+          <figure><img data-asset="a08" width="960" height="640" loading="eager" alt="شعار شركة لوجستيات فضي بارز مطبوع على ورق فايبر فحمي لشركة افتراضية اسمها ORBIT LOGISTICS"><figcaption><span class="latin">ORBIT LOGISTICS</span>شحن ولوجستيات — فضي بارز على فايبر فحمي</figcaption></figure>
+          <figure><img data-asset="a09" width="960" height="640" loading="eager" alt="شعار استوديو هندسي بحرف K هندسي من أعمدة معمارية وحروف نحاسية مجسمة على جدار استقبال داكن لعلامة افتراضية اسمها KAYAN"><figcaption><span class="latin">KAYAN</span>هندسة ومعمار — حروف نحاسية مجسمة على جدار استقبال داكن</figcaption></figure>
+        </div>
+        <div class="sc-body"><span class="no">01</span><div>
+          <h3>بناء الهويات البصرية</h3>
+          <p>تصميم الشعارات، أنظمة الألوان والخطوط، الأنماط البصرية ودليل استخدام العلامة لضمان اتساقها في مختلف التطبيقات. شعارات فاخرة معروضة كلٌّ بأسلوب يناسب هويتها — كل شعار في صورته الخاصة:</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media portrait"><img data-asset="a10" width="900" height="1585" loading="eager" alt="لوحة هوية بصرية وتصميم دعائي لشركة هندسة ومعمار افتراضية اسمها KAYAN: شعار ذهبي بأعمدة معمارية، إعلان لمبنى حديث، وتطبيقات الشعار على لافتة مضيئة وعلبة ونمط متكرر"><span class="sc-tag">مثال افتراضي — تصميم دعائي وهوية KAYAN</span></div>
+        <div class="sc-body"><span class="no">02</span><div>
+          <h3>التصميم الجرافيكي للشركات</h3>
+          <p>تصميم الإعلانات والمنشورات، القوالب الرقمية، المطبوعات التعريفية، العروض التقديمية والكتالوجات بما يتناسب مع نشاط العميل.</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media"><img data-asset="a11" width="960" height="640" loading="eager" alt="هاتف يعرض منشور إنستغرام مصمماً لمقهى افتراضي اسمه BLOOM CAFE بصورة قهوة لاتيه"><span class="sc-tag">مثال افتراضي — محتوى BLOOM CAFE</span></div>
+        <div class="sc-body"><span class="no">03</span><div>
+          <h3>إدارة وتصميم المحتوى</h3>
+          <p>تخطيط المحتوى البصري، كتابة النصوص الإعلانية، إعداد وجدولة المنشورات، وتنظيم حضور العلامة عبر منصات التواصل الاجتماعي.</p>
+        </div></div>
+      </article>
+      <article class="service-card wide">
+        <div class="sc-media portrait" style="background:#141414"><img data-asset="a12" width="736" height="1104" loading="eager" alt="لوحة إعلانية رقمية عمودية مضيئة داخل متجر فاخر تعرض ساعة يد أنيقة بحزام أزرق داكن لعلامة افتراضية اسمها AURORA مع عبارة ELEVATE EVERY MOMENT"><span class="sc-tag">مثال افتراضي — لوحة AURORA الرقمية</span></div>
+        <div class="sc-body"><span class="no">04</span><div>
+          <h3>الحملات الإعلانية</h3>
+          <p>ابتكار الأفكار والاتجاهات الفنية للحملات، وتصميم المواد الترويجية والإعلانات الموسمية والرقمية وفق أهداف المشروع.</p>
+        </div></div>
+      </article>
+      </div>
+      <div class="note-box">
+        <h3>الهدف</h3>
+        <p>هوية متسقة ومحتوى واضح يمكن استخدامهما بثقة في جميع نقاط التواصل مع الجمهور.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Production -->
+  <section id="production" class="sector-detail alt">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">04 / PRODUCTION</span></div>
+      <div class="sec-head">
+        <h2 class="sector-title">SILIN <span class="red">PRODUCTION</span></h2>
+        <p class="sub">التنفيذ والتوريد الإعلاني</p>
+        <p>نربط التصميم بالتصنيع والتوريد حسب الطلب، بالتنسيق مع المصانع والموردين في الصين، وفق المواصفات والهوية المعتمدة لكل مشروع.</p>
+      </div>
+      <div class="service-grid">
+      <article class="service-card wide">
+        <div class="sc-media"><img data-asset="a06" width="960" height="640" loading="eager" alt="واجهة مقهى مسائية بلافتة حروف مجسمة مضيئة لشركة افتراضية اسمها NOVA COFFEE"><span class="sc-tag">مثال افتراضي — لافتة NOVA COFFEE</span></div>
+        <div class="sc-body"><span class="no">01</span><div>
+          <h3>اللافتات والشعارات المجسمة</h3>
+          <p>لافتات خارجية وداخلية، حروف وشعارات مجسمة، حلول إضاءة أمامية وخلفية، ولافتات استقبال وواجهات تجارية.</p>
+        </div></div>
+      </article>
+      <article class="service-card wide">
+        <div class="sc-gallery cols4">
+          <figure><img data-asset="a13" width="540" height="810" loading="eager" alt="زي عامل لوجستيات: قميص بولو وقبعة كحليان بشعار مطرز لشركة افتراضية اسمها SWIFTEX"><figcaption><span class="latin">SWIFTEX</span>الشحن واللوجستيات</figcaption></figure>
+          <figure><img data-asset="a14" width="540" height="810" loading="eager" alt="زي طاقم مطعم: جاكيت شيف كريمي ومريلة عنابية بشعار مطرز لمطعم افتراضي اسمه SAFFRON"><figcaption><span class="latin">SAFFRON</span>المطاعم والمقاهي</figcaption></figure>
+          <figure><img data-asset="a15" width="540" height="810" loading="eager" alt="زي طبي: سكراب أخضر مزرق ومعطف أبيض بشعار مطرز لمصحة افتراضية اسمها NOUR CLINIC"><figcaption><span class="latin">NOUR CLINIC</span>المصحات والعيادات</figcaption></figure>
+          <figure><img data-asset="a16" width="540" height="720" loading="eager" alt="زي مندوب توصيل: جاكيت أحمر وأسود بخطوط عاكسة وقبعة لشركة افتراضية اسمها RAPIDGO"><figcaption><span class="latin">RAPIDGO</span>التوصيل السريع</figcaption></figure>
+        </div>
+        <div class="sc-body"><span class="no">02</span><div>
+          <h3>الأزياء المؤسسية</h3>
+          <p>ملابس الموظفين والقمصان والجيليات والمرايل والقبعات، مع خيارات الطباعة والتطريز وتخصيص الألوان والمقاسات. تصميم مستقل لكل مجال:</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media portrait" style="background:#f5f2e8"><img data-asset="a17" width="800" height="1200" loading="eager" alt="لوحة تغليف ومطبوعات كاملة لشركة مكسرات وبن افتراضية اسمها طازة TAZA بهوية خضراء وكريمية: كيس تسوق، أكياس مكسرات وبن، أكواب ورقية، صندوق هدايا، ملصقات، بطاقات أعمال، شريط تغليف، فاتورة وحقيبة قماش"><span class="sc-tag">مثال افتراضي — تغليف طازة</span></div>
+        <div class="sc-body"><span class="no">03</span><div>
+          <h3>التغليف والمطبوعات</h3>
+          <p>الأكياس والأكواب والمناديل والعبوات والملصقات، وبطاقات الأعمال والفواتير والأظرف والمواد المكتبية المطبوعة.</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media portrait" style="background:#f2f2f0"><img data-asset="a18" width="800" height="1200" loading="eager" alt="مجموعة هدايا ومنتجات دعائية مرتبة على خلفية فاتحة لشركة حج وعمرة افتراضية اسمها نور الحرمين بهوية خضراء وذهبية: مظلة وحقيبة قماش وترمس ماء وكوب وقبعة ودفتر وقلم وإحرام أبيض مطوي ومسبحة وميدالية مفاتيح"><span class="sc-tag">مثال افتراضي — هدايا نور الحرمين</span></div>
+        <div class="sc-body"><span class="no">04</span><div>
+          <h3>الهدايا والمنتجات الدعائية</h3>
+          <p>دفاتر وأقلام وحقائب وترامس ومنتجات مخصصة للمؤسسات والفعاليات والمعارض.</p>
+        </div></div>
+      </article>
+      <article class="service-card wide">
+        <div class="sc-duo">
+          <figure><img data-asset="a19" width="1600" height="1600" loading="eager" alt="لوحة إعلانية كبيرة على الطريق عند الغروب بخلفية بيضاء تعرض شعار SILIN ADVERTISING الأصلي وعبارة هوية تُرى وأثر يبقى وخدمات الشركة: طباعة وإعلان، التسويق الرقمي، والهوية البصرية، مع silin.com.ly"></figure>
+          <figure><img data-asset="a20" width="736" height="1288" loading="eager" alt="شاشة إعلانية رقمية منحنية ضخمة على زاوية مبنى في مدينة تعرض إعلان إضاءة بنفسجياً لعلامة افتراضية اسمها LUXARI مع عبارة WHERE AMBIENCE BECOMES ART"></figure>
+          <span class="sc-tag">لوحة SILIN الإعلانية — هوية تُرى وأثر يبقى</span>
+        </div>
+        <div class="sc-body"><span class="no">05</span><div>
+          <h3>الشاشات الإعلانية الرقمية</h3>
+          <p>شاشات LED داخلية وخارجية، وشاشات الطرقات والمباني والقوائم الرقمية، بمواصفات تحدد حسب الموقع والاستخدام.</p>
+        </div></div>
+      </article>
+      </div>
+      <div class="note-box">
+        <h3>آلية التنفيذ</h3>
+        <p>تُحدد الخامات والمقاسات والكميات والتكلفة قبل التصنيع، ويُنسَّق التركيب الفني عند الحاجة مع جهات مؤهلة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Digital -->
+  <section id="digital" class="sector-detail">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">05 / DIGITAL</span></div>
+      <div class="sec-head">
+        <h2 class="sector-title">SILIN <span class="red">DIGITAL</span></h2>
+        <p class="sub">الحلول الرقمية والبرمجية</p>
+        <p>نهدف إلى تمكين الشركات من بناء حضور رقمي وتشغيل خدماتها عبر حلول تقنية تتوافق مع هويتها وطبيعة أعمالها.</p>
+      </div>
+      <div class="service-grid">
+      <article class="service-card">
+        <div class="sc-media"><img data-asset="a07" width="960" height="640" loading="eager" alt="لابتوب يعرض موقعاً إلكترونياً أنيقاً لشركة سفر افتراضية اسمها ATLAS TRAVEL"><span class="sc-tag">مثال افتراضي — موقع ATLAS TRAVEL</span></div>
+        <div class="sc-body"><span class="no">01</span><div>
+          <h3>تصميم وتطوير المواقع الإلكترونية</h3>
+          <p>مواقع تعريفية، متاجر إلكترونية، مواقع للحجز وعرض الخدمات والقوائم الرقمية، مع واجهات متجاوبة مع الهواتف والحواسيب.</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media"><img data-asset="a21" width="960" height="640" loading="eager" alt="هاتف يعرض تطبيق توصيل لشركة افتراضية اسمها RAPIDGO مع خريطة تتبع الطلب"><span class="sc-tag">مثال افتراضي — تطبيق RAPIDGO</span></div>
+        <div class="sc-body"><span class="no">02</span><div>
+          <h3>التطبيقات والأنظمة المخصصة</h3>
+          <p>تصميم وتطوير تطبيقات Android وiOS ولوحات تحكم وفق نطاق العمل، بما يشمل الطلبات والتوصيل والشحن والحجوزات وإدارة العمليات.</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media"><img data-asset="a22" width="960" height="640" loading="eager" alt="تابلت يعرض لوحة تحكم نظام اشتراك لإدارة العيادات باسم افتراضي ClinicFlow مع رسوم بيانية ومواعيد"><span class="sc-tag">مثال افتراضي — نظام ClinicFlow</span></div>
+        <div class="sc-body"><span class="no">03</span><div>
+          <h3>التطبيقات والأنظمة بالاشتراك</h3>
+          <p>إتاحة حلول قابلة للتخصيص باسم العميل وشعاره وألوانه بنظام اشتراك شهري أو سنوي، وفق الأنظمة المتاحة واحتياجات النشاط.</p>
+        </div></div>
+      </article>
+      <article class="service-card">
+        <div class="sc-media"><img data-asset="a23" width="960" height="640" loading="eager" alt="أخصائي دعم تقني بسماعة رأس أمام شاشات تعرض لوحات أنظمة مترابطة في مكتب حديث"><span class="sc-tag">تكامل الأنظمة والدعم الفني</span></div>
+        <div class="sc-body"><span class="no">04</span><div>
+          <h3>التكامل والدعم التقني</h3>
+          <p>ربط الأنظمة بالخدمات المناسبة، وتحديد متطلبات الاستضافة والصيانة والتحديثات والدعم ضمن اتفاقية واضحة.</p>
+        </div></div>
+      </article>
+      </div>
+      <div class="note-box">
+        <h3>نموذجان للتعاون</h3>
+        <p><strong>تطوير مخصص</strong> حسب المشروع، أو <strong>اشتراك في حلول جاهزة</strong> عند توفرها. تُحدد حقوق الاستخدام وملكية البيانات ونطاق الدعم في العقد.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Approach -->
+  <section id="approach" style="background:var(--soft)">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">06 / OUR APPROACH</span></div>
+      <div class="sec-head">
+        <h2>من الفكرة إلى التنفيذ</h2>
+        <p class="sub">منهجية عمل متكاملة، بخطوات واضحة.</p>
+        <p>يمكن للعميل اختيار خدمة مستقلة أو التعاون معنا في مشروع متكامل يجمع القطاعات الثلاثة وفق احتياجاته وميزانيته.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="no">01</span><h3>فهم المشروع</h3><p>دراسة النشاط، الجمهور، أهداف العميل، الهوية الحالية، والمتطلبات الفنية والتشغيلية.</p></div>
+        <div class="step"><span class="no">02</span><h3>تحديد الحل ونطاق العمل</h3><p>صياغة الاتجاه الإبداعي وتحديد الخدمات والمخرجات والمواصفات والمدة والتكلفة قبل بدء التنفيذ.</p></div>
+        <div class="step"><span class="no">03</span><h3>التصميم والاعتماد</h3><p>إعداد المقترحات والتصاميم أو نماذج المحاكاة، ومراجعتها مع العميل حتى اعتمادها.</p></div>
+        <div class="step"><span class="no">04</span><h3>التنفيذ ومراجعة الجودة</h3><p>تنفيذ المواد الإعلانية، أو تنسيق التصنيع والتوريد، أو تطوير الحلول الرقمية وفق نطاق المشروع.</p></div>
+        <div class="step"><span class="no">05</span><h3>التسليم والمتابعة</h3><p>تسليم الملفات أو المنتجات أو الأنظمة، وتحديد إجراءات المتابعة والدعم وفق الاتفاق.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Fields -->
+  <section id="fields" class="fields dark">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">07 / SECTORS WE SERVE</span></div>
+      <div class="sec-head">
+        <h2>مجالات نخدمها</h2>
+        <p class="sub">حلول تُبنى على طبيعة كل نشاط.</p>
+        <p>تستند سيلين إلى خبرة في العمل الإبداعي مع قطاعات متنوعة، وتستهدف توسيع خدماتها لتلبية احتياجات المؤسسات والمشاريع التجارية والخدمية.</p>
+      </div>
+      <div class="fields-grid">
+        <div class="field-item"><span class="no">01</span> الشحن والخدمات اللوجستية</div>
+        <div class="field-item"><span class="no">02</span> الحوالات والخدمات المالية</div>
+        <div class="field-item"><span class="no">03</span> السفر والسياحة</div>
+        <div class="field-item"><span class="no">04</span> الحج والعمرة</div>
+        <div class="field-item"><span class="no">05</span> المطاعم والمقاهي</div>
+        <div class="field-item"><span class="no">06</span> العطور والعلامات التجارية</div>
+        <div class="field-item"><span class="no">07</span> التوصيل الداخلي والأمانات</div>
+        <div class="field-item"><span class="no">08</span> توصيل الطعام</div>
+        <div class="field-item"><span class="no">09</span> مصحات وعيادات الأسنان</div>
+        <div class="field-item"><span class="no">10</span> مصحات الولادة</div>
+      </div>
+      <div class="note-box">
+        <h3>خدمات حسب الطلب</h3>
+        <p>تُحدَّد تفاصيل كل مشروع وفق احتياجات العميل وإمكانية التنفيذ، وتُعرض نماذج الأعمال والمنتجات والحلول الرقمية في ملفات مستقلة لكل قطاع.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order -->
+  <section id="order">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">08 / START A PROJECT</span></div>
+      <div class="sec-head">
+        <h2>اطلب خدمتك</h2>
+        <p class="sub">جهّز طلبك في دقيقة، وأرسله عبر مسنجر.</p>
+        <p>املأ الحقول واختر القطاع والخدمة، وسنجهّز لك نص طلب مرتباً تنسخه وترسله لنا مباشرة في مسنجر — وسنبدأ معك من خطوة «فهم المشروع».</p>
+      </div>
+      <div class="order-grid">
+        <form id="orderForm" novalidate>
+          <div class="two">
+            <div class="field">
+              <label for="fName">اسمك</label>
+              <input id="fName" type="text" placeholder="مثال: أحمد" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="fBiz">اسم الشركة / النشاط</label>
+              <input id="fBiz" type="text" placeholder="مثال: شركة النور للشحن">
+            </div>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="fField">مجال النشاط</label>
+              <select id="fField">
+                <option>الشحن والخدمات اللوجستية</option>
+                <option>الحوالات والخدمات المالية</option>
+                <option>السفر والسياحة</option>
+                <option>الحج والعمرة</option>
+                <option>المطاعم والمقاهي</option>
+                <option>العطور والعلامات التجارية</option>
+                <option>التوصيل الداخلي والأمانات</option>
+                <option>توصيل الطعام</option>
+                <option>مصحات وعيادات الأسنان</option>
+                <option>مصحات الولادة</option>
+                <option>مجال آخر</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fSector">القطاع المطلوب</label>
+              <select id="fSector">
+                <option value="creative">CREATIVE — التصميم والإعلام</option>
+                <option value="production">PRODUCTION — التنفيذ والتوريد</option>
+                <option value="digital">DIGITAL — الحلول الرقمية</option>
+                <option value="all">مشروع متكامل — القطاعات الثلاثة</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fService">الخدمة المطلوبة</label>
+            <select id="fService"></select>
+          </div>
+          <div class="field">
+            <label>ما الذي تحتاجه أيضاً؟ (اختياري)</label>
+            <div class="chips" id="chips">
+              <button type="button" class="chip" aria-pressed="false">هوية بصرية كاملة</button>
+              <button type="button" class="chip" aria-pressed="false">إدارة محتوى سوشيال ميديا</button>
+              <button type="button" class="chip" aria-pressed="false">لافتة / واجهة</button>
+              <button type="button" class="chip" aria-pressed="false">أزياء مؤسسية</button>
+              <button type="button" class="chip" aria-pressed="false">تغليف ومطبوعات</button>
+              <button type="button" class="chip" aria-pressed="false">شاشة LED</button>
+              <button type="button" class="chip" aria-pressed="false">موقع إلكتروني</button>
+              <button type="button" class="chip" aria-pressed="false">تطبيق / نظام</button>
+            </div>
+            <p class="chip-count" id="chipCount"></p>
+          </div>
+          <div class="field">
+            <label for="fNotes">تفاصيل المشروع (اختياري)</label>
+            <textarea id="fNotes" placeholder="هدف المشروع، الجمهور المستهدف، الموعد المطلوب، أي تفاصيل تساعدنا على فهم مشروعك…"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-red" id="copyBtn">نسخ نص الطلب</button>
+            <a class="btn btn-outline" href="https://m.me/Asmaasilini" target="_blank" rel="noopener">فتح مسنجر للإرسال</a>
+          </div>
+          <p class="copy-note" id="copyNote" role="status"></p>
+        </form>
+
+        <aside class="preview" aria-label="معاينة نص الطلب">
+          <h3>معاينة رسالتك</h3>
+          <p class="hint">هذا النص سيصلنا كما هو — عدّل الحقول وستتحدث المعاينة فوراً.</p>
+          <pre id="previewText"></pre>
+          <a class="btn btn-red" style="width:100%" href="https://m.me/Asmaasilini" target="_blank" rel="noopener">تواصل معنا عبر مسنجر</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-label"><span class="brand">SILIN ADVERTISING</span><span class="num">09 / FAQ</span></div>
+      <div class="sec-head">
+        <h2>الأسئلة الشائعة</h2>
+        <p class="sub">قبل أن تبدأ مشروعك معنا.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>هل يمكنني طلب خدمة واحدة فقط دون مشروع متكامل؟</summary>
+          <p>نعم. يمكنك اختيار خدمة مستقلة من أي قطاع، أو التعاون معنا في مشروع متكامل يجمع القطاعات الثلاثة — التصميم والتنفيذ والحلول الرقمية — وفق احتياجاتك وميزانيتك.</p>
+        </details>
+        <details>
+          <summary>كيف تُحدد تكلفة المشروع ومدته؟</summary>
+          <p>بعد فهم المشروع، نحدد الحل ونطاق العمل: الخدمات والمخرجات والمواصفات والمدة والتكلفة، وكل ذلك قبل بدء التنفيذ. وفي قطاع التنفيذ والتوريد تُحدد الخامات والمقاسات والكميات والتكلفة قبل التصنيع.</p>
+        </details>
+        <details>
+          <summary>ما الفرق بين التطوير المخصص والاشتراك في الحلول الرقمية؟</summary>
+          <p>التطوير المخصص يُبنى حسب مشروعك ونطاق عملك، أما الاشتراك فيتيح حلولاً جاهزة قابلة للتخصيص باسمك وشعارك وألوانك بنظام شهري أو سنوي عند توفرها. تُحدد حقوق الاستخدام وملكية البيانات ونطاق الدعم في العقد.</p>
+        </details>
+        <details>
+          <summary>لدي هوية حالية، هل يمكن البناء عليها؟</summary>
+          <p>نعم. نبدأ بدراسة هويتك الحالية وأهدافك وجمهورك، ثم نبني عليها أو نطوّرها ضمن الاتجاه الإبداعي الذي نعتمده معك قبل التنفيذ.</p>
+        </details>
+        <details>
+          <summary>كيف أطلب وأتابع مشروعي؟</summary>
+          <p>جهّز طلبك من نموذج «اطلب خدمتك» في هذه الصفحة، انسخ النص، وأرسله لنا عبر مسنجر. هناك نكمل خطوة فهم المشروع ونبقى على تواصل حتى التسليم والمتابعة.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="wrap">
+      <h2>جاهز نبني حضور علامتك؟</h2>
+      <p>راسلنا الآن عبر مسنجر، وخلِّ SILIN هي عنوانك للتميّز — هوية تُرى، وأثر يبقى.</p>
+      <div class="cta-actions">
+        <a class="btn btn-white" href="https://m.me/Asmaasilini" target="_blank" rel="noopener">ابدأ المحادثة في مسنجر</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/Asmaasilini" target="_blank" rel="noopener">صفحة SILIN على فيسبوك</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="#top" aria-label="SILIN ADVERTISING"><img data-asset="a01" alt="شعار SILIN ADVERTISING الأصلي" width="1085" height="325" loading="eager"></a>
+    <nav aria-label="روابط سريعة">
+      <a href="#about">من نحن</a>
+      <a href="#creative">CREATIVE</a>
+      <a href="#production">PRODUCTION</a>
+      <a href="#digital">DIGITAL</a>
+      <a href="#order">اطلب خدمة</a>
+      <a href="https://m.me/Asmaasilini" target="_blank" rel="noopener">مسنجر</a>
+      <a href="https://www.facebook.com/Asmaasilini" target="_blank" rel="noopener">فيسبوك</a>
+    </nav>
+    <span class="hash">#هوية_تُرى_وأثر_يبقى</span>
+    <small>© <span id="year"></span> SILIN ADVERTISING — سيلين للدعاية والإعلان. هوية تُرى، وأثر يبقى.</small>
+  </div>
+</footer>
+
+<a class="messenger-fab" href="https://m.me/Asmaasilini" target="_blank" rel="noopener" aria-label="تواصل مع SILIN عبر مسنجر">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17V22l3.22-1.77c1.12.31 2.3.47 3.64.47 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm1.19 13.03l-2.55-2.72-4.98 2.72 5.48-5.82 2.61 2.72 4.92-2.72-5.48 5.82z"/></svg>
+  راسلنا في مسنجر
+</a>
+
+<script>
+// Image safety net: if any image fails to load, retry it once
+document.querySelectorAll('img').forEach(function(img){
+  img.addEventListener('error',function(){
+    if(img.dataset.retried)return;
+    img.dataset.retried='1';
+    var src=img.getAttribute('src');
+    img.src=src+(src.indexOf('?')>-1?'&':'?')+'retry=1';
+  });
+  if(img.complete&&img.naturalWidth===0&&img.getAttribute('src')){
+    img.dispatchEvent(new Event('error'));
+  }
+});
+
+// Intro film: play with sound on tap, native controls afterwards
+var introVideo=document.getElementById('introVideo'),
+    filmFrame=document.getElementById('filmFrame'),
+    filmPlayLabel=document.getElementById('filmPlayLabel');
+function playIntroFilm(){
+  introVideo.muted=false;
+  introVideo.volume=1;
+  introVideo.controls=true;
+  filmFrame.classList.add('playing');
+  var p=introVideo.play();
+  if(p&&p.catch){ p.catch(function(){ filmFrame.classList.remove('playing'); }); }
+}
+document.getElementById('filmPlay').addEventListener('click',playIntroFilm);
+document.getElementById('filmPlayBtn').addEventListener('click',function(){
+  filmFrame.scrollIntoView({behavior:'smooth',block:'center'});
+  playIntroFilm();
+});
+introVideo.addEventListener('ended',function(){
+  filmPlayLabel.textContent='إعادة مشاهدة الفيديو';
+  filmFrame.classList.remove('playing');
+});
+
+// Mobile menu
+var menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded',open);
+  menuBtn.textContent=open?'✕':'☰';
+});
+nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); menuBtn.textContent='☰'; menuBtn.setAttribute('aria-expanded','false'); }});
+
+// Duplicate marquee content for a seamless loop
+var track=document.getElementById('stripTrack');
+track.innerHTML+=track.innerHTML;
+
+// Services per sector (from the company profile)
+var sectorServices={
+  creative:['بناء الهويات البصرية','التصميم الجرافيكي للشركات','إدارة وتصميم المحتوى','الحملات الإعلانية'],
+  production:['اللافتات والشعارات المجسمة','الأزياء المؤسسية','التغليف والمطبوعات','الهدايا والمنتجات الدعائية','الشاشات الإعلانية الرقمية'],
+  digital:['تصميم وتطوير المواقع الإلكترونية','التطبيقات والأنظمة المخصصة','التطبيقات والأنظمة بالاشتراك','التكامل والدعم التقني'],
+  all:['مشروع متكامل يجمع القطاعات الثلاثة','أحتاج استشارة لتحديد الخدمة المناسبة']
+};
+var sectorNames={
+  creative:'CREATIVE — التصميم والإعلام',
+  production:'PRODUCTION — التنفيذ والتوريد الإعلاني',
+  digital:'DIGITAL — الحلول الرقمية والبرمجية',
+  all:'مشروع متكامل — القطاعات الثلاثة'
+};
+var fields={name:document.getElementById('fName'),biz:document.getElementById('fBiz'),
+  field:document.getElementById('fField'),sector:document.getElementById('fSector'),
+  service:document.getElementById('fService'),notes:document.getElementById('fNotes')};
+var preview=document.getElementById('previewText'), chipCount=document.getElementById('chipCount');
+
+function fillServices(){
+  var list=sectorServices[fields.sector.value]||[];
+  fields.service.innerHTML=list.map(function(s){return '<option>'+s+'</option>';}).join('');
+}
+function selectedChips(){
+  return Array.prototype.slice.call(document.querySelectorAll('.chip[aria-pressed="true"]'))
+    .map(function(c){return c.textContent.trim();});
+}
+function buildMessage(){
+  var chips=selectedChips();
+  var lines=['السلام عليكم SILIN، أرغب بطلب خدمة من شركتكم.',''];
+  lines.push('الاسم: '+(fields.name.value.trim()||'—'));
+  lines.push('اسم الشركة / النشاط: '+(fields.biz.value.trim()||'—'));
+  lines.push('مجال النشاط: '+fields.field.value);
+  lines.push('القطاع: '+sectorNames[fields.sector.value]);
+  lines.push('الخدمة المطلوبة: '+fields.service.value);
+  if(chips.length) lines.push('أحتاج أيضاً: '+chips.join('، '));
+  if(fields.notes.value.trim()) lines.push('تفاصيل المشروع: '+fields.notes.value.trim());
+  lines.push('','بانتظار ردكم، شكراً لكم.');
+  return lines.join('\n');
+}
+function refresh(){
+  preview.textContent=buildMessage();
+  var n=selectedChips().length;
+  chipCount.textContent=n?('اخترت '+n+(n===1?' عنصراً إضافياً':' عناصر إضافية')+'.'):'اختر ما تحتاجه بجانب الخدمة الأساسية، أو اتركه فارغاً.';
+}
+fields.sector.addEventListener('change',function(){ fillServices(); refresh(); });
+Object.keys(fields).forEach(function(k){
+  if(k==='sector')return;
+  fields[k].addEventListener('input',refresh);
+  fields[k].addEventListener('change',refresh);
+});
+document.querySelectorAll('.chip').forEach(function(c){
+  c.addEventListener('click',function(){
+    c.setAttribute('aria-pressed', c.getAttribute('aria-pressed')!=='true');
+    refresh();
+  });
+});
+fillServices();
+refresh();
+
+var copyNote=document.getElementById('copyNote');
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var text=buildMessage();
+  function done(){ copyNote.textContent='تم نسخ نص الطلب ✓ الصقه الآن في محادثة مسنجر وأرسله لنا.'; }
+  function fallback(){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }
+    catch(e){ copyNote.textContent='انسخ النص من معاينة الرسالة يدوياً، ثم الصقه في مسنجر.'; }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else fallback();
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+<script src="assets/a01.js"></script>
+<script src="assets/a02.js"></script>
+<script src="assets/a03-1.js"></script>
+<script src="assets/a03-2.js"></script>
+<script src="assets/a03-3.js"></script>
+<script src="assets/a03-4.js"></script>
+<script src="assets/a03-5.js"></script>
+<script src="assets/a04.js"></script>
+<script src="assets/a05.js"></script>
+<script src="assets/a06.js"></script>
+<script src="assets/a07.js"></script>
+<script src="assets/a08.js"></script>
+<script src="assets/a09.js"></script>
+<script src="assets/a10.js"></script>
+<script src="assets/a11.js"></script>
+<script src="assets/a12.js"></script>
+<script src="assets/a13.js"></script>
+<script src="assets/a14.js"></script>
+<script src="assets/a15.js"></script>
+<script src="assets/a16.js"></script>
+<script src="assets/a17.js"></script>
+<script src="assets/a18.js"></script>
+<script src="assets/a19.js"></script>
+<script src="assets/a20.js"></script>
+<script src="assets/a21.js"></script>
+<script src="assets/a22.js"></script>
+<script src="assets/a23.js"></script>
+<script>
+(function(){var A=window.__SILIN_ASSETS||{};
+document.querySelectorAll('[data-asset]').forEach(function(el){var v=A[el.getAttribute('data-asset')];if(v)el.src=v;});
+document.querySelectorAll('[data-asset-poster]').forEach(function(el){var v=A[el.getAttribute('data-asset-poster')];if(v)el.poster=v;});
+var vid=document.getElementById('introVideo');if(vid&&vid.src)vid.load();
+})();
+</script>
+</body>
+</html>
